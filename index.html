@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AFAQ PRODUCTION | إنتاج مرئي وتسويق</title>
+<meta name="description" content="AFAQ PRODUCTION: إنتاج مرئي، تصوير، تصميم، دعاية وإعلان، وتسويق. أفلام فعاليات وشركات، إعلانات منتجات، ومحتوى سوشال.">
+<meta property="og:title" content="AFAQ PRODUCTION | إنتاج مرئي وتسويق">
+<meta property="og:image" content="assets/img/posters/v15.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300..800&family=Tajawal:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: a production house's reel night: confident, few words, the work speaks.
+   IDEA: a cinema frame on set, then the catalogue of works filed by specialty, project and client.
+   PICTURE: a 2.39:1 frame with REC and running timecode, playing the company's footage.
+   COLOUR and TYPE: charcoal ground, wine glow from the logo, champagne accent; Alexandria + Tajawal.
+   LAYOUT: hero frame, client credits, about, services, works index, three numbered sections of projects, process timeline, contact. */
+:root{color-scheme:dark;--bg:#141114;--bg2:#1b1519;--deep:#0d0b0d;--wine:#620f25;--glow:#95244f;--champ:#e2c3ac;--ink:#f5efea;--soft:#b9aba6;--line:#3a2e33}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.75 'Tajawal',Tahoma,sans-serif;overflow-x:clip}
+html[lang=en] body{font-family:'Alexandria',Arial,sans-serif;font-size:16px;line-height:1.65}
+html[lang=ar] .en,html[lang=en] .ar{display:none!important}
+h1,h2,h3{font-family:'Alexandria',Tahoma,sans-serif;margin:0;font-weight:700;line-height:1.3;text-wrap:balance}
+p{margin:0} a{color:inherit} img,video{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(64px,8vw,112px) max(5vw,18px)}
+.band.alt{background:var(--bg2)}
+.dot{display:inline-flex;align-items:center;gap:10px;font:500 15px 'Alexandria',sans-serif;color:var(--champ);margin-bottom:14px}
+.dot::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--glow);box-shadow:0 0 12px var(--glow)}
+.h2{font-size:clamp(30px,4vw,48px)}
+.lead{font-size:clamp(18px,1.6vw,21px);color:#e9ded8;max-width:62ch}
+.soft{color:var(--soft)}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:999px;font:600 16px 'Alexandria',sans-serif;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:background .2s,border-color .2s,box-shadow .2s;color:var(--ink);background:transparent}
+.btn.primary{background:var(--champ);color:#1b1416;box-shadow:0 0 28px rgba(226,195,172,.35)}
+.btn.primary:hover{box-shadow:0 0 40px rgba(226,195,172,.55)}
+.btn.ghost{border-color:rgba(245,239,234,.35)}
+.btn.ghost:hover{border-color:var(--champ)}
+.btn svg{width:16px;height:16px;fill:currentColor}
+:focus-visible{outline:2px solid var(--champ);outline-offset:3px}
+
+/* top bar */
+.top{position:fixed;inset:0 0 auto 0;z-index:30;background:rgba(13,11,13,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.pill{max-width:1240px;margin:0 auto;display:flex;align-items:center;gap:20px;padding:0 max(5vw,18px);height:64px}
+.pill .brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.pill .brand img{width:36px;height:33px;object-fit:contain}
+.pill .brand .wm{font:700 15px/1 'Alexandria',sans-serif;letter-spacing:.12em;color:var(--ink);direction:ltr;white-space:nowrap}.pill .brand .wm i{font-style:normal;font-weight:400;color:var(--champ)}
+.pill nav{display:flex;gap:4px;margin-inline-start:auto;overflow-x:auto;scrollbar-width:none;height:100%}
+.pill nav a{position:relative;display:flex;align-items:center;white-space:nowrap;text-decoration:none;font:500 14.5px 'Alexandria',sans-serif;color:#d9ccc6;padding:0 12px;height:100%}
+.pill nav a::after{content:"";position:absolute;inset:auto 12px 0 12px;height:2px;background:var(--champ);transform:scaleX(0);transition:transform .25s}
+.pill nav a.on{color:var(--ink)}.pill nav a.on::after{transform:scaleX(1)}
+.pill .lang{min-width:44px;min-height:36px;border-radius:6px;border:1px solid rgba(245,239,234,.3);background:transparent;color:var(--ink);font:600 13px 'Alexandria',sans-serif;cursor:pointer}
+@media(max-width:820px){.pill .brand .wm{display:none}.pill nav a{padding:0 8px;font-size:13px}.pill nav a::after{inset-inline:8px}}
+@media(max-width:560px){.pill nav{overflow-x:auto;scrollbar-width:none;flex:1;min-width:0;-webkit-mask-image:linear-gradient(90deg,transparent,#000 14px,#000 calc(100% - 14px),transparent)}.pill nav::-webkit-scrollbar{display:none}.pill nav{gap:2px}.pill nav a{flex:0 0 auto;white-space:nowrap;padding:0 9px;font-size:12.5px}}
+
+/* hero: full-bleed rotating reel */
+.hero{position:relative;min-height:100svh;display:grid;place-items:center;text-align:center;padding:120px max(5vw,18px) 110px;overflow:hidden;background:#000;isolation:isolate}
+.hero .bg{position:absolute;inset:0;z-index:-2}
+.hero .bg video,.hero .bg img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;transition:opacity .7s ease}
+.hero .bg .on{opacity:1}
+.hero::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(13,11,13,.7) 0,rgba(13,11,13,.3) 35%,rgba(13,11,13,.45) 65%,rgba(13,11,13,.95) 100%),radial-gradient(ellipse at 50% 60%,rgba(98,15,37,.35),transparent 70%)}
+.hero .in{max-width:980px}
+.bm{direction:ltr;margin:0 0 14px;line-height:.95;text-shadow:0 6px 40px rgba(0,0,0,.55)}
+.bm b{display:block;font:800 clamp(64px,13vw,190px)/.9 'Alexandria',sans-serif;letter-spacing:.06em;color:#fff}
+.bm span{display:block;font:300 clamp(16px,2.6vw,34px)/1 'Alexandria',sans-serif;letter-spacing:.62em;margin-inline-start:.62em;color:var(--champ);margin-top:clamp(8px,1.4vw,18px)}
+.hero .dot{justify-content:center}
+.hero h1{font-size:clamp(24px,3.2vw,42px);line-height:1.45;margin:22px 0 12px}
+.hero .lead{margin:0 auto 28px;text-shadow:0 2px 14px rgba(0,0,0,.6)}
+.cta{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.segs{position:absolute;bottom:30px;left:50%;transform:translateX(-50%);display:flex;gap:6px;direction:ltr}
+.segs i{width:22px;height:3px;border-radius:2px;background:rgba(245,239,234,.28);overflow:hidden;position:relative}
+.segs i.on::after{content:"";position:absolute;inset:0;background:var(--champ);transform-origin:left;animation:fill var(--d,5s) linear forwards}
+.segs i.done{background:rgba(226,195,172,.7)}
+@keyframes fill{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+@media(max-width:560px){.segs i{width:14px}.hero{padding-bottom:90px}}
+
+/* proof: numbers + clients */
+.proof{background:var(--deep);border-block:1px solid var(--line);padding:clamp(40px,5vw,64px) max(5vw,18px)}
+.proof .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);gap:clamp(28px,5vw,72px);align-items:center}
+.stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.stat{border:1px solid var(--line);border-radius:16px;padding:22px 24px;background:linear-gradient(160deg,rgba(149,36,79,.22),rgba(255,255,255,.01))}
+.stat b{display:block;font:700 clamp(44px,5.5vw,72px)/1 'Alexandria',sans-serif;color:var(--champ);direction:ltr;text-align:start}
+html[dir=rtl] .stat b{text-align:right}
+.stat p{margin-top:10px;font:500 17px 'Alexandria',sans-serif;color:#eadfd9}
+@media(max-width:860px){.proof .wrap{grid-template-columns:1fr}}
+
+/* clients: end-credits list */
+.credits{display:flex;flex-direction:column;gap:16px}
+.credits .lbl{font:600 15px 'Alexandria',sans-serif;color:var(--soft)}
+.credits ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 34px}
+.credits ul{gap:14px 34px}.credits li{font:600 clamp(18px,2vw,26px) 'Alexandria',sans-serif;color:#eadfd9}
+
+/* about */
+.about{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:clamp(32px,6vw,96px);align-items:center}
+.mark{position:relative;aspect-ratio:1;display:grid;place-items:center}
+.mark::before{content:"";position:absolute;inset:6%;border-radius:50%;background:radial-gradient(circle,rgba(149,36,79,.55),transparent 68%)}
+.mark img{position:relative;width:70%}
+.belief{margin-top:26px;padding-inline-start:20px;border-inline-start:3px solid var(--glow);color:var(--soft);font-size:18px}
+@media(max-width:800px){.about{grid-template-columns:1fr}.mark{max-width:240px;width:100%;margin-inline:auto}}
+
+/* services */
+.svc{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:36px}
+.svc a{display:block;text-decoration:none;border:1px solid var(--line);border-radius:14px;padding:24px;background:rgba(255,255,255,.015);transition:border-color .2s,background .2s}
+.svc a:hover{border-color:var(--champ);background:rgba(226,195,172,.05)}
+.svc h3{font-size:20px;margin-bottom:6px}
+.svc p{color:var(--soft);font-size:15.5px}
+.svc .go{display:block;margin-top:14px;font:500 14px 'Alexandria',sans-serif;color:var(--champ)}
+@media(max-width:900px){.svc{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.svc{grid-template-columns:1fr}}
+
+/* works index */
+.chips{display:flex;gap:8px;flex-wrap:wrap;margin:26px 0 8px}
+.chips button{min-height:44px;padding:0 18px;border-radius:999px;border:1px solid var(--line);background:transparent;color:#e5d9d3;font:500 15px 'Alexandria',sans-serif;cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--champ);color:#1b1416;border-color:var(--champ)}
+.grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));grid-auto-rows:clamp(70px,7.2vw,104px);grid-auto-flow:dense;gap:12px;margin-top:22px}
+.tile{position:relative;overflow:hidden;border-radius:10px;background:#1a1418;cursor:pointer;border:0;padding:0;color:inherit;text-align:start;grid-column:span 4;grid-row:span 3;isolation:isolate}
+.tile.s-hero{grid-column:span 8;grid-row:span 4}.tile.s-sq{grid-column:span 4;grid-row:span 4}
+.tile.s-tall{grid-column:span 3;grid-row:span 5}.tile.s-half{grid-column:span 6;grid-row:span 3}
+.tile.s-sm{grid-column:span 3;grid-row:span 2}.tile.s-5{grid-column:span 5;grid-row:span 3}.tile.s-7{grid-column:span 7;grid-row:span 3}
+.grid.flt .tile{grid-column:span 4;grid-row:span 3}.grid.flt .tile.s-tall{grid-column:span 3;grid-row:span 5}
+.tile img,.tile video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1),opacity .5s}
+.tile video{opacity:0}.tile.playing video{opacity:1}
+.tile:hover img,.tile:hover video,.tile:focus-visible img{transform:scale(1.045)}
+.tile::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,8,10,.55) 0,transparent 30%,transparent 50%,rgba(10,8,10,.88) 100%);z-index:1;pointer-events:none}
+.tile .tn{position:absolute;top:12px;inset-inline-start:14px;z-index:2;font:500 13px 'Alexandria',sans-serif;color:var(--champ)}
+.tile .tg{position:absolute;top:10px;inset-inline-end:12px;z-index:2;font-size:12px;padding:3px 10px;border-radius:999px;background:rgba(13,11,13,.55);border:1px solid rgba(245,239,234,.18);color:#eadfd9;backdrop-filter:blur(6px)}
+.tile .tb{position:absolute;inset:auto 14px 12px 14px;z-index:2;display:flex;align-items:flex-end;justify-content:space-between;gap:10px}
+.tile .tt,.tile .tc{display:block}.tile .tt{font:600 clamp(15px,1.35vw,20px)/1.3 'Alexandria',sans-serif;color:#fff;margin:0}
+.tile .tc{font-size:13px;color:#d9ccc6;margin-top:2px}
+.tile .tk{flex:none;display:flex;align-items:center;gap:6px;font-size:12px;color:#fff;padding:5px 10px;border-radius:999px;background:rgba(149,36,79,.85)}
+.tile .tk svg{width:10px;height:10px;fill:currentColor}
+.tile.s-hero .tt{font-size:clamp(20px,2vw,30px)}
+.tile.hide{display:none}
+
+@media(max-width:820px){.grid{grid-template-columns:repeat(6,minmax(0,1fr));grid-auto-rows:84px;gap:10px}
+ .tile,.grid.flt .tile,.tile.s-sq,.tile.s-sm,.tile.s-5,.tile.s-7{grid-column:span 3;grid-row:span 3}.tile.s-hero{grid-column:span 6;grid-row:span 4}
+ .tile.s-tall,.grid.flt .tile.s-tall{grid-column:span 3;grid-row:span 5}.tile.s-half,.tile.s-mw,.grid.flt .tile.s-mw{grid-column:span 6;grid-row:span 3}}
+@media(max-width:560px){.grid{grid-auto-rows:64px;gap:8px}.tile .tg{display:none}.tile .tc{font-size:12px}.tile .tk{display:none}.tile .tt{font-size:15px}}
+
+/* section opener */
+.opener{position:relative;min-height:62vh;display:flex;align-items:flex-end;padding:clamp(56px,8vw,96px) max(5vw,18px);overflow:hidden}
+.opener img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.opener::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(20,17,20,.96),rgba(20,17,20,.35))}
+.opener .in{position:relative;z-index:1;max-width:1240px;width:100%;margin:0 auto}
+.opener .num{font:300 clamp(64px,10vw,140px)/1 'Alexandria',sans-serif;color:var(--champ)}
+.opener h2{font-size:clamp(36px,5.5vw,72px);margin:8px 0 10px}
+
+/* project block */
+.proj{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:clamp(24px,4vw,64px);align-items:start;padding:clamp(40px,5vw,64px) 0;border-top:1px solid var(--line)}
+.proj:first-child{border-top:0}
+.proj .meta{position:sticky;top:96px}
+.proj .type{font:500 14px 'Alexandria',sans-serif;color:var(--champ)}
+.proj h3{font-size:clamp(28px,3vw,40px);margin:6px 0 4px}
+.proj .client{font:500 15px 'Alexandria',sans-serif;color:var(--soft);margin-bottom:14px}
+.proj .desc{color:#e3d8d2}
+.facts{margin-top:20px}
+.facts div{display:flex;gap:16px;align-items:baseline;border-top:1px solid var(--line);padding:12px 0}
+.facts b{font:700 26px 'Alexandria',sans-serif;min-width:84px;color:var(--ink)}
+.facts span{color:var(--soft);font-size:15px}
+@media(max-width:860px){.proj{grid-template-columns:1fr}.proj .meta{position:static}}
+
+.media{display:grid;gap:14px}
+.media.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.media.three{grid-template-columns:repeat(3,minmax(0,1fr))}
+.media.v2{grid-template-columns:repeat(2,minmax(0,1fr));max-width:620px}
+.media.v3{grid-template-columns:repeat(3,minmax(0,1fr))}
+@media(max-width:560px){.media.two,.media.three{grid-template-columns:1fr}.media.v3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.card{position:relative;display:block;width:100%;padding:0;border:0;background:#0d0b0d;border-radius:10px;overflow:hidden;cursor:pointer;color:var(--ink);text-align:start;font:inherit}
+.card img{width:100%;aspect-ratio:16/9;object-fit:cover;transition:transform .6s ease}
+.card.big img{aspect-ratio:16/8}
+.card.tall img{aspect-ratio:9/16}
+.card:hover img{transform:scale(1.04)}
+.card .cap{position:absolute;inset:auto 0 0 0;padding:40px 16px 14px;background:linear-gradient(to top,rgba(14,11,13,.92),transparent);font-size:14.5px}
+.play{position:absolute;top:50%;left:50%;width:60px;height:60px;margin:-30px 0 0 -30px;border-radius:50%;background:rgba(20,17,20,.45);border:1.5px solid rgba(245,239,234,.85);display:grid;place-items:center;backdrop-filter:blur(4px);transition:background .2s}
+.card:hover .play{background:var(--glow)}
+.play svg{width:20px;height:20px;margin-left:4px;fill:#fff}
+.ph{display:block;width:100%;padding:0;border:0;border-radius:8px;overflow:hidden;cursor:zoom-in;background:#0d0b0d}
+.ph img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.ph:hover img{transform:scale(1.03)}
+.mosaic{display:grid;grid-template-columns:1.5fr 1fr 1fr;grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;aspect-ratio:16/9}
+.mosaic .ph:first-child{grid-row:span 2}
+.quad{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.quad .ph{aspect-ratio:2/3}
+.six{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.six .ph{aspect-ratio:3/2}
+@media(max-width:560px){.mosaic{grid-template-columns:1fr 1fr;aspect-ratio:auto}.mosaic .ph{aspect-ratio:4/3}.mosaic .ph:first-child{grid-column:span 2;grid-row:auto}.quad{grid-template-columns:repeat(2,minmax(0,1fr))}.six{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* behind the scenes */
+.btsg{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:14px;margin-top:30px;align-items:stretch}
+.btsg video{width:100%;height:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:#000}
+.btsg video:last-child{aspect-ratio:auto}
+@media(max-width:700px){.btsg{grid-template-columns:1fr}.btsg video:last-child{aspect-ratio:16/9}}
+
+/* two-up photo grid */
+.g2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.g2 .ph{aspect-ratio:16/10}
+@media(max-width:560px){.g2{grid-template-columns:1fr}}
+
+/* process timeline */
+.tl{margin-top:36px;border:1px solid var(--line);border-radius:16px;background:var(--deep);padding:22px;direction:ltr}
+.tracks{position:relative}
+.trk{display:flex;align-items:center;gap:10px;margin-bottom:8px}
+.trk i{font:600 12px 'Alexandria',sans-serif;color:var(--soft);width:26px;font-style:normal}
+.lane{flex:1;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:6px}
+.clip{min-height:54px;border-radius:8px;border:0;cursor:pointer;font:600 14px 'Alexandria',sans-serif;color:var(--ink);background:linear-gradient(180deg,rgba(149,36,79,.55),rgba(98,15,37,.55));padding:6px 8px;transition:filter .2s,outline-color .2s;outline:2px solid transparent}
+.clip.on{outline-color:var(--champ);filter:brightness(1.25)}
+.wave{height:30px;border-radius:6px;background:repeating-linear-gradient(90deg,rgba(226,195,172,.35) 0 2px,transparent 2px 6px);opacity:.6}
+.head-line{position:absolute;top:-8px;bottom:-8px;width:2px;background:var(--champ);box-shadow:0 0 10px var(--champ);transition:left .45s cubic-bezier(.2,.7,.2,1);pointer-events:none}
+.tl .explain{direction:rtl;margin-top:18px;min-height:56px}
+html[lang=en] .tl .explain{direction:ltr}
+.tl .explain b{font:600 19px 'Alexandria',sans-serif;display:block;margin-bottom:4px}
+@media(max-width:640px){.clip{font-size:11px;min-height:46px;padding:4px}}
+
+/* contact */
+.contact{text-align:center;background:radial-gradient(ellipse at 50% 100%,rgba(149,36,79,.45),transparent 65%),var(--bg2)}
+.contact h2{font-size:clamp(36px,6vw,72px);margin:6px 0 18px}
+.contact .rows{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:28px}
+.contact .rows a{direction:ltr;unicode-bidi:isolate}
+.contact .num{margin-top:18px;color:var(--soft);font-size:15px}
+footer{padding:26px max(5vw,18px);border-top:1px solid var(--line);color:var(--soft);font-size:14px;display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+
+/* dialogs */
+dialog{border:0;padding:0;background:transparent;max-width:none;max-height:none;width:100vw;height:100vh}
+dialog::backdrop{background:rgba(8,6,8,.95)}
+.dlg{width:100%;height:100%;display:grid;place-items:center;padding:60px 16px 24px}
+.dlg video,.dlg img{max-width:min(1400px,100%);max-height:calc(100vh - 120px);border-radius:8px;background:#000}
+.dlg .t{margin-top:10px;color:var(--soft);font-size:15px;text-align:center}
+.x,.nb{position:fixed;width:48px;height:48px;border-radius:50%;border:1px solid rgba(245,239,234,.4);background:rgba(20,17,20,.6);color:#fff;font-size:22px;cursor:pointer;z-index:2}
+.x{top:14px;inset-inline-end:16px}
+.nb{top:50%;margin-top:-24px}.nb.prev{inset-inline-start:14px}.nb.next{inset-inline-end:14px}
+
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card img,.ph img{transition:none}.head-line{transition:none}}
+</style>
+</head>
+<body>
+
+<div class="top"><div class="pill">
+  <a class="brand" href="#top" aria-label="AFAQ PRODUCTION"><img src="assets/img/logo-symbol.png" alt=""><span class="wm">AFAQ <i>PRODUCTION</i></span></a>
+  <nav id="nav">
+    <a href="#index"><span class="ar">الأعمال</span><span class="en">Work</span></a>
+    <a href="#films"><span class="ar">الأفلام</span><span class="en">Films</span></a>
+    <a href="#ads"><span class="ar">الإعلانات</span><span class="en">Ads</span></a>
+    <a href="#photo"><span class="ar">التصوير</span><span class="en">Photo</span></a>
+    <a href="#events"><span class="ar">الفعاليات</span><span class="en">Events</span></a>
+    <a href="#design"><span class="ar">التصاميم</span><span class="en">Design</span></a>
+    <a href="#contact"><span class="ar">تواصل</span><span class="en">Contact</span></a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language">EN</button>
+</div></div>
+
+<section class="hero" id="top">
+  <div class="bg" id="reel" aria-hidden="true"><img class="on" src="assets/img/hero/h01.jpg" alt=""></div>
+  <div class="in">
+    <p class="dot"><span class="ar">إنتاج مرئي · تصوير · تصميم · دعاية وإعلان · تسويق</span><span class="en">Video · Photography · Design · Advertising · Marketing</span></p>
+    <p class="bm" role="heading" aria-level="1"><b>AFAQ</b><span>PRODUCTION</span></p>
+    <h1><span class="ar">نصنع من الفكرة أفقاً لا حدود له</span><span class="en">We turn an idea into a horizon</span></h1>
+    <p class="lead"><span class="ar">شركة إنتاج إعلامي وتسويق. نكتب الفكرة، ونصوّرها، ونمنتجها، ونوصلها إلى جمهورها.</span><span class="en">A media production and marketing company. We write the idea, film it, edit it, and take it to its audience.</span></p>
+    <div class="cta">
+      <a class="btn primary" href="#index"><span class="ar">تصفّح أعمالنا</span><span class="en">Browse our work</span></a>
+      <a class="btn ghost" href="https://wa.me/966559240883"><span class="ar">تواصل عبر واتساب</span><span class="en">WhatsApp us</span></a>
+    </div>
+  </div>
+  <div class="segs" id="segs" aria-hidden="true"></div>
+</section>
+
+<section class="proof" aria-label="Numbers and clients"><div class="wrap">
+  <div class="stats">
+    <div class="stat"><b data-n="160">+160</b><p><span class="ar">إعلان نفّذناه</span><span class="en">Ads produced</span></p></div>
+    <div class="stat"><b data-n="60">+60</b><p><span class="ar">عميل وثق بنا</span><span class="en">Clients who trusted us</span></p></div>
+  </div>
+  <div class="credits">
+  <p class="lbl"><span class="ar">عملاؤنا</span><span class="en">Our clients</span></p>
+  <ul><li>HUMAIN</li><li>PwC</li><li>STC Bank</li><li><span class="ar">بنك التنمية الاجتماعية</span><span class="en">Social Development Bank</span></li><li><span class="ar">سنتروم</span><span class="en">Centrom</span></li><li>Deer</li><li>V.Hookah</li></ul>
+  </div>
+</div></section>
+
+<section class="band" id="about">
+  <div class="wrap about">
+    <div>
+      <p class="dot"><span class="ar">من نحن</span><span class="en">About us</span></p>
+      <h2 class="h2"><span class="ar">من الفكرة إلى الشاشة.</span><span class="en">From idea to screen.</span></h2>
+      <p class="lead" style="margin-top:20px"><span class="ar">نجمع تحت سقف واحد كل ما تحتاجه علامتك لتُرى وتُسمع: الفكرة والسيناريو، والتصوير والمونتاج، والتصميم، والحملة التي توصل كل ذلك إلى جمهورها.</span><span class="en">Everything your brand needs to be seen and heard, under one roof: concept and script, filming and editing, design, and the campaign that carries it to its audience.</span></p>
+      <p class="belief"><span class="ar">نؤمن أن لكل فكرة أفقاً يستحق أن يُرى، ولكل تفصيل أثراً يصنع الفرق.</span><span class="en">Every idea has a horizon worth seeing, and every detail leaves a mark.</span></p>
+    </div>
+    <div class="mark"><img src="assets/img/logo-symbol.png" alt="شعار AFAQ PRODUCTION"></div>
+  </div>
+</section>
+
+<section class="band alt" id="services">
+  <div class="wrap">
+    <p class="dot"><span class="ar">ماذا نقدم</span><span class="en">What we do</span></p>
+    <h2 class="h2"><span class="ar">كل ما تحتاجه علامتك، تحت سقف واحد.</span><span class="en">Everything your brand needs, under one roof.</span></h2>
+    <div class="svc">
+      <a href="#films"><h3><span class="ar">الإنتاج المرئي والصوتي</span><span class="en">Video & audio production</span></h3><p><span class="ar">إعلانات، أفلام مؤسسية، وثائقيات وبودكاست، من السيناريو إلى المونتاج والتلوين.</span><span class="en">Commercials, corporate films, documentaries and podcasts, from script to edit and grade.</span></p><span class="go"><span class="ar">شاهد الأفلام ←</span><span class="en">See films →</span></span></a>
+      <a href="#photo"><h3><span class="ar">التصوير الفوتوغرافي</span><span class="en">Photography</span></h3><p><span class="ar">مؤسسي، بورتريه، رياضة، عقار ومنتجات، بمعالجة احترافية لكل صورة.</span><span class="en">Corporate, portraits, sport, real estate and products, every image retouched.</span></p><span class="go"><span class="ar">شاهد الصور ←</span><span class="en">See photos →</span></span></a>
+      <a href="#ads"><h3><span class="ar">الدعاية والحملات التسويقية</span><span class="en">Advertising & campaigns</span></h3><p><span class="ar">تخطيط الحملة وإبداعها وإطلاقها، ثم قياس أثرها.</span><span class="en">Planning, creating and launching campaigns, then measuring their impact.</span></p><span class="go"><span class="ar">شاهد الإعلانات ←</span><span class="en">See ads →</span></span></a>
+      <a href="#ads"><h3><span class="ar">إدارة الحسابات وصناعة المحتوى</span><span class="en">Social media & content</span></h3><p><span class="ar">خطة محتوى شهرية، وإنتاج ونشر ومتابعة يومية.</span><span class="en">Monthly content plans, production, publishing and daily care.</span></p><span class="go"><span class="ar">شاهد المحتوى ←</span><span class="en">See content →</span></span></a>
+      <a href="#design"><h3><span class="ar">التصميم والهوية البصرية</span><span class="en">Design & visual identity</span></h3><p><span class="ar">شعارات وهويات متكاملة، وتصاميم السوشال والمطبوعات.</span><span class="en">Logos and complete identities, social media and print design.</span></p><span class="go"><span class="ar">شاهد التصاميم ←</span><span class="en">See design →</span></span></a>
+      <a href="#events"><h3><span class="ar">الفعاليات والواجهات واللوحات</span><span class="en">Events, facades & signage</span></h3><p><span class="ar">تنظيم الفعاليات، وتصميم وتنفيذ الواجهات واللوحات الإعلانية.</span><span class="en">Event production, and the design and build of facades and signage.</span></p><span class="go"><span class="ar">شاهد الفعاليات ←</span><span class="en">See events →</span></span></a>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="index">
+  <div class="wrap">
+    <p class="dot"><span class="ar">أعمالنا</span><span class="en">Our work</span></p>
+    <h2 class="h2"><span class="ar">صورة تبقى بعد انتهاء الحدث.</span><span class="en">Images that outlast the moment.</span></h2>
+    <p class="lead" style="margin-top:18px"><span class="ar">من أفلام الفعاليات والشركات لجهات مثل HUMAIN وPwC وبنك التنمية الاجتماعية، إلى إعلانات المنتجات ومحتوى السوشال، وتصوير الحفلات والفعاليات الكبرى، وتصميم الهويات البصرية والواجهات. كل عمل هنا صنعناه بأيدينا، من الفكرة حتى التسليم.</span><span class="en">From event and corporate films for HUMAIN, PwC and the Social Development Bank, to product ads and social content, large concerts and events, and visual identities and storefronts. Every piece here we made ourselves, from idea to delivery.</span></p>
+    <div class="chips" id="chips" role="group" aria-label="Filter"></div>
+    <div class="grid" id="ixb"></div>
+  </div>
+</section>
+
+<div id="sections"></div>
+
+<section class="band" id="bts">
+  <div class="wrap">
+    <p class="dot"><span class="ar">خلف الكواليس</span><span class="en">Behind the scenes</span></p>
+    <h2 class="h2"><span class="ar">فريقنا ومعداتنا، في موقع التصوير.</span><span class="en">Our crew and kit, on set.</span></h2>
+    <p class="lead" style="margin-top:16px"><span class="ar">طاقم متكامل وكاميرات سينمائية، نأتي بها إلى موقعك أينما كان.</span><span class="en">A full crew and cinema cameras, brought to wherever you are.</span></p>
+    <div class="btsg">
+      <video data-lazy="assets/video/bts2.mp4" poster="assets/img/bts/b2.jpg" muted loop playsinline preload="none" aria-label="Behind the scenes"></video>
+      <video data-lazy="assets/video/bts1.mp4" poster="assets/img/bts/b1.jpg" muted loop playsinline preload="none" aria-label="Behind the scenes"></video>
+    </div>
+  </div>
+</section>
+
+<section class="band alt" id="process">
+  <div class="wrap">
+    <p class="dot"><span class="ar">كيف نعمل</span><span class="en">How we work</span></p>
+    <h2 class="h2"><span class="ar">من الفكرة إلى النشر، على خط زمني واحد.</span><span class="en">From idea to release, on one timeline.</span></h2>
+    <div class="tl">
+      <div class="tracks" id="tracks">
+        <div class="trk"><i>V1</i><div class="lane" id="lane"></div></div>
+        <div class="trk"><i>A1</i><div class="lane"><div class="wave" style="grid-column:1/-1"></div></div></div>
+        <div class="head-line" id="playhead"></div>
+      </div>
+      <div class="explain" id="explain"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap">
+    <p class="dot"><span class="ar">تواصل معنا</span><span class="en">Contact</span></p>
+    <h2><span class="ar">لنبدأ مشروعك القادم.</span><span class="en">Let's start your next project.</span></h2>
+    <p class="lead" style="margin:0 auto"><span class="ar">أخبرنا بفكرتك، ونرجع لك بتصور واضح وخطة إنتاج.</span><span class="en">Tell us your idea, and we'll come back with a clear concept and production plan.</span></p>
+    <div class="rows">
+      <a class="btn primary" href="https://wa.me/966559240883"><span class="ar">واتساب</span><span class="en">WhatsApp</span> · 055 924 0883</a>
+      <a class="btn ghost" href="mailto:afaq.for.production@gmail.com">afaq.for.production@gmail.com</a>
+    </div>
+    <p class="num"><span class="ar">الجوال</span><span class="en">Phone</span>: <span dir="ltr">055 924 0883</span></p>
+  </div>
+</section>
+
+<footer><span><span>AFAQ PRODUCTION</span> · <span class="ar">إنتاج مرئي وتسويق</span><span class="en">Production & marketing</span></span><span>© 2026</span></footer>
+
+<dialog id="player" aria-label="Video">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <div class="dlg"><div><video id="pv" controls playsinline preload="metadata"></video><p class="t" id="pt"></p></div></div>
+</dialog>
+<dialog id="lightbox" aria-label="Photo">
+  <button class="x" type="button" data-close aria-label="Close">×</button>
+  <button class="nb prev" type="button" id="lbPrev" aria-label="Previous">‹</button>
+  <button class="nb next" type="button" id="lbNext" aria-label="Next">›</button>
+  <div class="dlg"><img id="lbImg" alt=""></div>
+</dialog>
+
+<script>
+{
+const T=(ar,en)=>`<span class="ar">${ar}</span><span class="en">${en}</span>`;
+const play='<span class="play"><svg viewBox="0 0 24 24"><path d="M6 4l14 8-14 8z"/></svg></span>';
+const FILM={
+  v15:['جناح HUMAIN · الفيلم الأول','HUMAIN pavilion · film one'],v14:['جناح HUMAIN · الفيلم الثاني','HUMAIN pavilion · film two'],
+  v05:['ورش الحرف اليدوية','Handcraft workshops'],v10:['ورشة الخزف','Ceramics workshop'],v09:['فن الخيوط والورق','String and paper art'],
+  v11:['حفل التكريم','Honouring ceremony'],v12:['برنامج «صوّر بإبداع وعدّل بذكاء»','Photography programme'],v13:['معسكر ثون التطويري','Thon development camp'],
+  v04:['PwC · اليوم الوطني','PwC · Saudi National Day'],v06:['سنتروم · أمسية تراثية','Centrom · heritage evening'],v00:['STC Bank · فعالية تقنية مالية','STC Bank · fintech event'],
+  v08:['Deer · إعلان منتج','Deer · product ad'],v07:['Deer · النسخة الثانية','Deer · second cut'],
+  v03:['V.Hookah · ريلز المشروبات','V.Hookah · drinks reel'],v02:['V.Hookah · ريلز الأطباق','V.Hookah · food reel'],v01:['V.Hookah · ريلز الأجواء','V.Hookah · ambience reel']
+};
+const SPEC={film:['أفلام الفعاليات والشركات','Event & corporate films'],ads:['الإعلانات والمحتوى','Ads & content'],photo:['التصوير الفوتوغرافي','Photography'],events:['الفعاليات الكبرى','Major events'],design:['التصاميم والهويات','Design & identity']};
+/* sections: specialty -> projects */
+const SECTIONS=[
+ {id:'films',spec:'film',num:'01',img:'assets/img/posters/v06.jpg',sub:['نغطي الحدث، ونحوّله إلى فيلم يُشاهَد بعده.','We cover the moment, and turn it into a film people watch after.'],projects:[
+  {id:'p-humain',name:['HUMAIN','HUMAIN'],client:['HUMAIN','HUMAIN'],type:['تغطية معرض','Exhibition coverage'],out:['فيلمان 4K','Two 4K films'],
+   desc:['فيلمان يوثقان حضور HUMAIN في المعرض: الجناح، والوفود، وتجارب الذكاء الاصطناعي.','Two films on HUMAIN at the exhibition: the pavilion, the delegations and the AI experiences.'],
+   facts:[['2','2','فيلمان يرويان أيام المعرض','Two films from the exhibition days'],['جوّي','Aerial','لقطات درون تكشف حجم الحدث','Drone shots that show the scale'],['حيّ','Live','لحظات حقيقية مع الوفود والزوار','Real moments with delegations and visitors']],
+   media:{kind:'films',cls:'two',items:['v15','v14']}},
+  {id:'p-sdb',name:['ستة برامج، ستة أفلام','Six programmes, six films'],client:['بنك التنمية الاجتماعية','Social Development Bank'],type:['سلسلة أفلام','Film series'],out:['6 أفلام','6 films'],
+   desc:['أفلام لبرامج البنك ومبادراته: ورش الحرف اليدوية، والخزف، وفن الخيوط، وحفل التكريم، وبرنامج التصوير، ومعسكر ثون.','Films for the bank\'s programmes: handcraft, ceramics, string art, the honouring ceremony, a photography programme and the Thon camp.'],
+   facts:[['6','6','أفلام لستة برامج مختلفة','Films for six programmes'],['قصص','Stories','المستفيدون أبطال كل فيلم','Beneficiaries lead every film'],['ثقة','Trust','عميل يعود إلينا برنامجاً بعد آخر','A client who returns, programme after programme']],
+   media:{kind:'films',cls:'three',items:['v05','v10','v09','v11','v12','v13']}},
+  {id:'p-pwc',name:['اليوم الوطني','Saudi National Day'],client:['PwC','PwC'],type:['فيلم فعالية','Event film'],out:['فيلم','Film'],
+   desc:['احتفال PwC باليوم الوطني السعودي: العرضة، والعود، وفرحة فريق العمل.','PwC celebrating Saudi National Day: the ardah, the oud and a team in celebration.'],
+   facts:[['هوية','Identity','روح اليوم الوطني داخل بيئة العمل','National Day spirit inside the workplace'],['فرح','Joy','العرضة والعود وابتسامات الفريق','Ardah, oud and smiling teams']],
+   media:{kind:'films',cls:'',items:['v04'],big:1}},
+  {id:'p-centrom',name:['أمسية تراثية','Heritage evening'],client:['سنتروم','Centrom'],type:['فيلم فعالية','Event film'],out:['فيلم','Film'],
+   desc:['أمسية تراثية ليلية: الصقور، والقهوة، والموسيقى، تحت إضاءة دافئة.','A night of heritage: falcons, coffee and music under warm light.'],
+   facts:[['تراث','Heritage','صقور وقهوة وموسيقى في ليلة واحدة','Falcons, coffee and music in one night'],['ليل','Night','إضاءة دافئة تصنع الأجواء','Warm light that sets the mood']],
+   media:{kind:'films',cls:'',items:['v06'],big:1}},
+  {id:'p-stc',name:['فعالية التقنية المالية','Fintech event'],client:['STC Bank','STC Bank'],type:['تغطية فعالية','Event coverage'],out:['فيلم','Film'],
+   desc:['تغطية مشاركة STC Bank في حدث للتقنية المالية: تسليم الجوائز، وتوقيع الاتفاقيات، والمقابلات.','STC Bank at a fintech event: awards, signings and interviews.'],
+   facts:[['لحظات','Moments','الجوائز والتوقيعات كما حدثت','Awards and signings as they happened'],['إيقاع','Pace','مونتاج يواكب حماس الحدث','An edit that keeps the event\'s energy']],
+   media:{kind:'films',cls:'',items:['v00'],big:1}}
+ ]},
+ {id:'ads',spec:'ads',num:'02',img:'assets/img/posters/v03.jpg',sub:['إعلانات منتجات، ومحتوى قصير مصمم للشاشة العمودية.','Product ads and short-form content made for the vertical screen.'],projects:[
+  {id:'p-deer',name:['إعلان منتج','Product ad'],client:['Deer','Deer'],type:['إعلان منتج · عمودي 4K','Product ad · vertical 4K'],out:['إعلانان','Two ads'],
+   desc:['إعلانان لمنتج العناية Deer، مصممان للعرض العمودي على السوشال: المنتج، والملمس، واللحظة.','Two ads for Deer personal care, made for vertical social: the product, the texture, the moment.'],
+   facts:[['2','2','إعلانان بإخراج سينمائي','Two cinematic ads'],['ملمس','Texture','لقطات قريبة تُظهر المنتج كما يُحَس','Close-ups that make you feel the product']],
+   media:{kind:'films',cls:'v2',items:['v08','v07'],tall:1}},
+  {id:'p-vh',name:['ريلز المطعم','Restaurant reels'],client:['V.Hookah','V.Hookah'],type:['محتوى سوشال · ريلز','Social content · reels'],out:['3 ريلز','3 reels'],
+   desc:['ثلاثة ريلز للمطعم: الأجواء، والأطباق، وتحضير المشروبات أمام الكاميرا.','Three reels for the restaurant: the space, the plates and drinks made on camera.'],
+   facts:[['3','3','ريلز تفتح الشهية','Reels that build appetite'],['أجواء','Mood','المكان والطبق والمشروب في ثوانٍ','Place, plate and drink in seconds']],
+   media:{kind:'films',cls:'v3',items:['v03','v02','v01'],tall:1}}
+ ]},
+ {id:'photo',spec:'photo',num:'03',img:'assets/img/photos/perfume-14.jpg',sub:['شركات، وأشخاص، ورياضة، وعقار، ومنتجات.','Companies, people, sport, property and products.'],projects:[
+  {id:'p-corp',name:['بيئة العمل','The workplace'],client:['جهات وشركات','Organisations'],type:['تصوير مؤسسي','Corporate photography'],out:['صور','Photos'],
+   desc:['صور حقيقية لفرق العمل في مكاتبها وتنقلاتها، لمواقع الشركات وتقاريرها.','Real teams at work and on the move, for company websites and reports.'],facts:[],
+   media:{kind:'photos',layout:'six',items:['work-07','work-22','work-26','work-35','work-39','work-17']}},
+  {id:'p-port',name:['البورتريه المؤسسي','Corporate portraits'],client:['فرق الإدارة','Leadership teams'],type:['تصوير مؤسسي','Corporate photography'],out:['صور','Photos'],
+   desc:['صور موحدة الإضاءة والخلفية لفرق الإدارة، جاهزة للموقع والتقارير السنوية.','Consistent light and backdrop for leadership teams, ready for websites and annual reports.'],facts:[],
+   media:{kind:'photos',layout:'quad',items:['portrait-05','portrait-01','portrait-19','portrait-23']}},
+  {id:'p-sport',name:['اللحظة الحاسمة','The decisive moment'],client:['بطولات وأكاديميات','Tournaments & academies'],type:['تصوير رياضي','Sports photography'],out:['صور','Photos'],
+   desc:['كرة القدم والتنس، للبطولات والأكاديميات والرعاة.','Football and tennis, for tournaments, academies and sponsors.'],facts:[],
+   media:{kind:'photos',layout:'mosaic',items:['sport-04','sport-10','sport-07','sport-28','sport-24']}},
+  {id:'p-re',name:['المساحة كما يجب أن تُرى','Space as it should be seen'],client:['مطورون عقاريون','Developers'],type:['تصوير عقاري','Real estate photography'],out:['صور','Photos'],
+   desc:['صور داخلية وخارجية للمطورين ومنصات التأجير.','Interiors and exteriors for developers and rental platforms.'],facts:[],
+   media:{kind:'photos',layout:'mosaic',items:['realestate-39','realestate-08','realestate-23','realestate-06','realestate-24']}},
+  {id:'p-prod',name:['عطور، وحلويات، ومجوهرات','Perfume, sweets and jewellery'],client:['علامات تجارية','Brands'],type:['تصوير منتجات','Product photography'],out:['صور','Photos'],
+   desc:['صور للمتاجر الإلكترونية والحملات، على خلفية بيضاء أو بإخراج فني.','For online stores and campaigns, on white or art-directed.'],facts:[],
+   media:{kind:'photos',layout:'mosaic',items:['perfume-10','choc-05','choc-12','gold-11','gold-12']}}
+ ]},
+ {id:'events',spec:'events',num:'04',img:'assets/img/events/ev-laser.jpg',sub:['حفلات ونزالات ومؤتمرات بآلاف الحضور. نصوّر من خلف الجمهور ليظهر حجم المسرح والحدث.','Concerts, fights and conferences with thousands in the room. We shoot from behind the crowd to show the scale.'],projects:[
+  {id:'p-concerts',name:['حفلات بحجم المسرح','Concerts at full scale'],client:['حفلات تامر حسني وفؤاد عبدالواحد','Tamer Hosny & Fouad Abdulwahed concerts'],type:['تصوير حفلات','Concert photography'],out:['صور','Photos'],
+   desc:['نقف خلف الجمهور لنلتقط المسرح كاملاً: الإضاءة، والشاشات، وآلاف الحاضرين في لقطة واحدة.','We stand behind the crowd to capture the whole stage: the lights, the screens and thousands of fans in one frame.'],facts:[],
+   media:{kind:'photos',layout:'g2',items:['events/ev-laser','events/ev-bw','events/ev-stage','events/ev-smoke']}},
+  {id:'p-shows',name:['نزالات وعروض','Fights and shows'],client:['مواسم وبطولات','Seasons & tournaments'],type:['تصوير رياضي وعروض','Sport & show photography'],out:['صور','Photos'],
+   desc:['لحظة الدخول، والضربة، والصالة الممتلئة. صور تنقل حماس الحدث كما هو.','The walkout, the punch and the packed arena. Pictures that carry the energy as it was.'],facts:[],
+   media:{kind:'photos',layout:'g2',items:['events/ev-arena','events/ev-walkout','events/ev-boxer','events/ev-tennis']}},
+  {id:'p-conf',name:['مؤتمرات ومعارض','Conferences & exhibitions'],client:['جهات ومنظّمو فعاليات','Organisers & exhibitors'],type:['تغطية فعاليات','Event coverage'],out:['صور','Photos'],
+   desc:['الأجنحة، والمتحدثون على المسرح، وحركة الزوار.','The stands, the speakers on stage and the flow of visitors.'],facts:[],
+   media:{kind:'photos',layout:'six',items:['events/ev-elm','events/ev-talk1','events/ev-talk2']}}
+ ]},
+ {id:'design',spec:'design',num:'05',img:'assets/img/design/kova2.jpg',sub:['هويات بصرية، وواجهات محلات، وتصميم داخلي، بتصوّر ثلاثي الأبعاد قبل التنفيذ.','Visual identities, storefronts and interiors, visualised in 3D before they are built.'],projects:[
+  {id:'p-hajjaj',name:['هوية مكتب محاماة','A law firm identity'],client:['شركة حجاج عبدالرحمن الضويحي للمحاماة','Hajjaj Abdul Rahman Al Dhuwaihi Company'],type:['هوية بصرية','Visual identity'],out:['هوية','Identity'],
+   desc:['شعار وهوية كاملة: الألوان، والمطبوعات، والملفات، واللوحات، وتصاميم الإعلانات، والمكتب.','A logo and complete identity: colours, stationery, folders, signage, ad designs and the office.'],facts:[],
+   media:{kind:'photos',layout:'mosaic',items:['design/hj-banner','design/hj-poster','design/hj-marks','design/hj-print','design/hj-office']}},
+  {id:'p-kova',name:['واجهة كوفا','The KOVA storefront'],client:['كوفا · حي الخالدية','KOVA · Al Khalidiyah'],type:['تصميم واجهة وهوية','Storefront & identity'],out:['تصاميم','Designs'],
+   desc:['واجهة محل قهوة بهوية كاملة: اللافتة، والإضاءة، ونافذة الطلب والاستلام، نهاراً وليلاً.','A coffee kiosk facade with full identity: the sign, the lighting and the order window, by day and by night.'],facts:[],
+   media:{kind:'photos',layout:'g2',items:['design/kova1','design/kova2','design/kova3','design/kova4']}},
+  {id:'p-basbusa',name:['بسبوسة لاب','Basbusa Lab'],client:['Basbusa Lab','Basbusa Lab'],type:['تصميم داخلي','Interior design'],out:['تصاميم','Designs'],
+   desc:['تصميم داخلي لمحل حلويات: المخطط، والواجهات الداخلية، وجدول المواد والأثاث، وتصوّر ثلاثي الأبعاد.','Interior design for a dessert shop: the plan, the elevations, the materials and furniture schedules, and 3D renders.'],facts:[],
+   media:{kind:'photos',layout:'g2',items:['design/bas3','design/bas1','design/bas2','design/bas4']}},
+  {id:'p-petroly',name:['محطة بترولي','Petroly station'],client:['بترولي · Petroly','Petroly'],type:['هوية محطة وتصميم ثلاثي الأبعاد','Station branding & 3D'],out:['تصاميم','Designs'],
+   desc:['تطبيق هوية محطة الوقود على المظلة، واللوحة، والمضخات، بتصوّر ثلاثي الأبعاد.','The fuel station identity applied to the canopy, the pylon sign and the pumps, in 3D.'],facts:[],
+   media:{kind:'photos',layout:'six',items:['design/pet1','design/pet2','design/pet3']}}
+ ]}
+];
+
+/* render sections */
+const filmCard=(id,o)=>`<button class="card${o.tall?' tall':''}${o.big?' big':''}" type="button" data-play="${id}"><img src="assets/img/posters/${id}.jpg" alt="${FILM[id][0]}" loading="lazy">${play}<span class="cap">${T(FILM[id][0],FILM[id][1])}</span></button>`;
+let PH=[];const P=n=>`assets/img/${n.includes('/')?n:'photos/'+n}.jpg`;
+const photoBtn=n=>{PH.push(n);return `<button class="ph" type="button" data-ph="${PH.length-1}" aria-label="Open photo"><img src="${P(n)}" alt="" loading="lazy"></button>`};
+const mediaHtml=m=>m.kind==='films'?`<div class="media ${m.cls}">${m.items.map(id=>filmCard(id,m)).join('')}</div>`:`<div class="${m.layout}">${m.items.map(photoBtn).join('')}</div>`;
+const facts=f=>f.length?`<div class="facts">${f.map(([a,ae,b,be])=>`<div><b>${T(a,ae)}</b><span>${T(b,be)}</span></div>`).join('')}</div>`:'';
+document.getElementById('sections').innerHTML=SECTIONS.map((s,si)=>`
+<section id="${s.id}">
+  <div class="opener"><img src="${s.img}" alt="" loading="lazy"><div class="in"><p class="num">${s.num}</p><h2>${T(SPEC[s.spec][0],SPEC[s.spec][1])}</h2><p class="lead">${T(s.sub[0],s.sub[1])}</p></div></div>
+  <div class="band${si%2?' alt':''}"><div class="wrap">
+  ${s.projects.map(p=>`<article class="proj" id="${p.id}">
+    <div class="meta"><p class="type">${T(p.type[0],p.type[1])}</p><h3>${T(p.name[0],p.name[1])}</h3><p class="client">${T('العميل: '+p.client[0],'Client: '+p.client[1])}</p><p class="desc">${T(p.desc[0],p.desc[1])}</p>${facts(p.facts)}</div>
+    ${mediaHtml(p.media)}
+  </article>`).join('')}
+  </div></div>
+</section>`).join('');
+
+/* works index */
+const ROWS=[];SECTIONS.forEach(s=>s.projects.forEach(p=>ROWS.push({...p,spec:s.spec})));
+const CH=[['all','الكل','All'],['film','الأفلام','Films'],['ads','الإعلانات والمحتوى','Ads & content'],['photo','التصوير','Photography'],['events','الفعاليات','Events'],['design','التصاميم','Design']];
+const chips=document.getElementById('chips'),ixb=document.getElementById('ixb');
+chips.innerHTML=CH.map(([k,a,e])=>`<button type="button" data-f="${k}" aria-pressed="${k==='all'}">${T(a,e)}</button>`).join('');
+const COVER={'p-humain':'v15','p-sdb':'v05','p-pwc':'v04','p-centrom':'v06','p-stc':'v00','p-deer':'v08','p-vh':'v03'};
+const SIZE={'p-humain':'s-hero','p-sdb':'s-sq','p-deer':'s-tall','p-vh':'s-tall','p-concerts':'s-half','p-shows':'s-sm','p-conf':'s-sm','p-corp':'s-half','p-hajjaj':'s-half','p-sport':'s-sm','p-re':'s-sm','p-kova':'s-sm','p-basbusa':'s-sm','p-petroly':'s-mw'};
+const ORDER=['p-humain','p-sdb','p-pwc','p-centrom','p-stc','p-deer','p-vh','p-concerts','p-shows','p-conf','p-corp','p-hajjaj','p-sport','p-re','p-kova','p-basbusa','p-port','p-prod','p-petroly'];
+ROWS.sort((a,b)=>ORDER.indexOf(a.id)-ORDER.indexOf(b.id));
+const PLAYI='<svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg>';
+ixb.innerHTML=ROWS.map((r,i)=>{const m=r.media,film=m.kind==='films',v=COVER[r.id];
+ const img=film?`assets/img/posters/${v}.jpg`:P(m.items[0]);
+ const n=m.items.length,k=film?T(n>1?n+' أفلام':'فيلم',n>1?n+' films':'Film'):r.spec==='design'?T(n+' تصاميم',n+' designs'):T(n+' صور',n+' photos');
+ return `<button type="button" class="tile ${SIZE[r.id]||''}" data-go="${r.id}" data-spec="${r.spec}" ${film?`data-v="${v}"`:`data-phs="${m.items.join(',')}"`} aria-label="${r.name[0]} — ${r.client[0]}">
+ <img src="${img}" alt="" loading="lazy">${film?'<video muted loop playsinline preload="none"></video>':''}
+ <span class="tn">${String(i+1).padStart(2,'0')}</span><span class="tg">${T(SPEC[r.spec][0],SPEC[r.spec][1])}</span>
+ <span class="tb"><span><span class="tt">${T(r.name[0],r.name[1])}</span><span class="tc">${T(r.client[0],r.client[1])}</span></span><span class="tk">${film?PLAYI:''}<span>${k}</span></span></span></button>`}).join('');
+const renderIx=f=>{ixb.classList.toggle('flt',f!=='all');ixb.querySelectorAll('.tile').forEach(t=>t.classList.toggle('hide',f!=='all'&&t.dataset.spec!==f))};
+const canHover=matchMedia('(hover:hover)').matches,reduce=matchMedia('(prefers-reduced-motion: reduce)').matches;
+const startT=t=>{if(reduce)return;if(t.dataset.v){const vd=t.querySelector('video');if(!vd.src)vd.src=`assets/video/${t.dataset.v}.mp4`;vd.play().then(()=>t.classList.add('playing')).catch(()=>{})}
+ else{const L=t.dataset.phs.split(','),im=t.querySelector('img');let j=0;clearInterval(t._iv);t._iv=setInterval(()=>{j=(j+1)%L.length;im.style.opacity=.35;setTimeout(()=>{im.src=P(L[j]);im.style.opacity=1},220)},1100)}};
+const stopT=t=>{if(t.dataset.v){const vd=t.querySelector('video');vd.pause();t.classList.remove('playing')}else{clearInterval(t._iv);const im=t.querySelector('img');im.src=P(t.dataset.phs.split(',')[0]);im.style.opacity=1}};
+if(canHover){ixb.querySelectorAll('.tile').forEach(t=>{t.addEventListener('mouseenter',()=>startT(t));t.addEventListener('mouseleave',()=>stopT(t));t.addEventListener('focus',()=>startT(t));t.addEventListener('blur',()=>stopT(t))})}
+else if('IntersectionObserver' in window){const io=new IntersectionObserver(es=>es.forEach(e=>{const t=e.target;if(t.dataset.v)return;e.isIntersecting?startT(t):stopT(t)}),{threshold:.6});ixb.querySelectorAll('.tile').forEach(t=>io.observe(t))}
+chips.addEventListener('click',e=>{const b=e.target.closest('[data-f]');if(!b)return;chips.querySelectorAll('button').forEach(x=>x.setAttribute('aria-pressed',x===b));renderIx(b.dataset.f)});
+const go=id=>document.getElementById(id).scrollIntoView({behavior:reduce?'auto':'smooth'});
+ixb.addEventListener('click',e=>{const r=e.target.closest('[data-go]');if(r)go(r.dataset.go)});
+
+/* hero reel: short clips that change */
+const REEL=['h01','h02','h03','h04','h05','h06','h07','h08','h09','h10','h11'];
+const reel=document.getElementById('reel'),segs=document.getElementById('segs');
+segs.innerHTML=REEL.map(()=>'<i></i>').join('');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+  const mk=()=>{const v=document.createElement('video');v.muted=true;v.playsInline=true;v.setAttribute('playsinline','');v.preload='auto';reel.appendChild(v);return v};
+  const A=[mk(),mk()];let cur=0,slot=0;
+  const load=(v,i)=>{v.src=`assets/video/${REEL[i]}.mp4`;v.load()};
+  const mark=i=>{[...segs.children].forEach((e,k)=>{e.classList.remove('on');e.classList.toggle('done',k<i)});const d=A[slot].duration;segs.children[i].style.setProperty('--d',(isFinite(d)?d:5)+'s');void segs.children[i].offsetWidth;segs.children[i].classList.add('on')};
+  const start=()=>{const v=A[slot];v.play().then(()=>{reel.querySelectorAll('.on').forEach(e=>e!==v&&e.classList.remove('on'));v.classList.add('on');mark(cur);load(A[1-slot],(cur+1)%REEL.length)}).catch(()=>{})};
+  A.forEach(v=>v.addEventListener('ended',()=>{if(v!==A[slot])return;cur=(cur+1)%REEL.length;slot=1-slot;start()}));
+  A.forEach(v=>v.addEventListener('loadedmetadata',()=>{if(v===A[slot])segs.children[cur].style.setProperty('--d',v.duration+'s')}));
+  load(A[0],0);start();
+}
+
+/* behind the scenes: play when visible */
+const bio=new IntersectionObserver(es=>es.forEach(e=>{const v=e.target;if(e.isIntersecting){if(!v.src)v.src=v.dataset.lazy;v.play().catch(()=>{})}else v.pause()}),{threshold:.3});
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.querySelectorAll('.btsg video').forEach(v=>bio.observe(v));
+
+/* process timeline */
+const STEPS=[['الفهم','Brief','نستمع لهدفك وجمهورك، ونحدد الرسالة والمخرجات.','We listen to your goal and audience, and define the message and deliverables.'],
+ ['الفكرة','Idea','نكتب الفكرة والسيناريو ونرسم الستوري بورد.','We write the concept and script, and draw the storyboard.'],
+ ['التحضير','Prep','المواقع، والطاقم، والمعدات، وجدول التصوير.','Locations, crew, equipment and the shooting schedule.'],
+ ['التصوير','Shoot','تصوير سينمائي على الأرض ومن الجو.','Cinematic filming on the ground and from the air.'],
+ ['المونتاج','Edit','مونتاج، وتلوين، وصوت، وموشن جرافيك.','Editing, grading, sound and motion graphics.'],
+ ['النشر','Release','نسخ لكل منصة، أفقية وعمودية، جاهزة للنشر.','Versions for every platform, horizontal and vertical, ready to publish.']];
+const lane=document.getElementById('lane'),ph=document.getElementById('playhead'),ex=document.getElementById('explain');
+lane.innerHTML=STEPS.map((s,i)=>`<button class="clip" type="button" data-s="${i}">${T(s[0],s[1])}</button>`).join('');
+const setStep=i=>{lane.querySelectorAll('.clip').forEach((c,k)=>c.classList.toggle('on',k===i));
+  const c=lane.children[i],tr=document.getElementById('tracks').getBoundingClientRect(),r=c.getBoundingClientRect();ph.style.left=(r.left-tr.left+r.width/2)+'px';
+  ex.innerHTML=`<b>${T(STEPS[i][0],STEPS[i][1])}</b><span class="soft">${T(STEPS[i][2],STEPS[i][3])}</span>`;};
+lane.addEventListener('click',e=>{const c=e.target.closest('[data-s]');if(c)setStep(+c.dataset.s)});
+let cur=0;const ro=new ResizeObserver(()=>setStep(cur));ro.observe(lane);
+lane.addEventListener('click',e=>{const c=e.target.closest('[data-s]');if(c)cur=+c.dataset.s});
+setStep(0);
+
+/* language */
+const root=document.documentElement,langBtn=document.getElementById('lang');
+const setLang=l=>{root.lang=l;root.dir=l==='ar'?'rtl':'ltr';langBtn.textContent=l==='ar'?'EN':'ع';document.title=l==='ar'?'AFAQ PRODUCTION | إنتاج مرئي وتسويق':'AFAQ PRODUCTION | Production & Marketing';try{localStorage.setItem('afaq-lang',l)}catch(e){};setStep(cur)};
+let saved='ar';try{saved=localStorage.getItem('afaq-lang')||'ar'}catch(e){}
+setLang(saved==='en'?'en':'ar');
+langBtn.addEventListener('click',()=>setLang(root.lang==='ar'?'en':'ar'));
+
+/* pill nav: mark current section */
+const links=[...document.querySelectorAll('#nav a')];
+const io=new IntersectionObserver(es=>{es.forEach(en=>{if(en.isIntersecting){links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+en.target.id))}})},{rootMargin:'-45% 0px -50% 0px'});
+['about','services','index','films','ads','photo','events','design','bts','process','contact'].forEach(id=>{const el=document.getElementById(id);if(el)io.observe(el)});
+
+/* video player */
+const player=document.getElementById('player'),pv=document.getElementById('pv'),pt=document.getElementById('pt');
+document.addEventListener('click',e=>{const b=e.target.closest('[data-play]');if(!b)return;const id=b.dataset.play;
+  pv.src=`assets/video/${id}.mp4`;pv.poster=`assets/img/posters/${id}.jpg`;pt.textContent=FILM[id][root.lang==='ar'?0:1];
+  player.showModal();pv.play().catch(()=>{})});
+player.addEventListener('close',()=>{pv.pause();pv.removeAttribute('src');pv.load()});
+
+/* lightbox */
+const lb=document.getElementById('lightbox'),lbImg=document.getElementById('lbImg');let li=0;
+const show=i=>{li=(i+PH.length)%PH.length;lbImg.src=P(PH[li])};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-ph]');if(!b)return;show(+b.dataset.ph);lb.showModal()});
+document.getElementById('lbPrev').addEventListener('click',()=>show(li-1));
+document.getElementById('lbNext').addEventListener('click',()=>show(li+1));
+lb.addEventListener('keydown',e=>{const rtl=root.dir==='rtl';if(e.key==='ArrowLeft')show(li+(rtl?1:-1));if(e.key==='ArrowRight')show(li+(rtl?-1:1))});
+document.querySelectorAll('[data-close]').forEach(b=>b.addEventListener('click',()=>b.closest('dialog').close()));
+document.querySelectorAll('dialog').forEach(d=>d.addEventListener('click',e=>{if(e.target.classList.contains('dlg'))d.close()}));
+}
+</script>
+</body>
+</html>
